@@ -2,13 +2,19 @@ Simple tag helper that will disable a link if the supplied boolean is false. Thi
 
 ## Usage
 ```html
-<a asp-enabled="@Boolean">Link</a>
+<a href="#" asp-enabled="@Boolean">Link</a>
+```
+
+#### Output
+
+```html
+<a href="#" class="disable-link">Link</a>
 ```
 
 ## Attributes
 
 | Name | Required | Data Type | Descirption |
-|------|----------|-----------|-------------|
+|-|:-:|:-:|-|
 | asp-enabled | Required | Boolean | Boolean that sets if the link is enabled or not |
 
 
