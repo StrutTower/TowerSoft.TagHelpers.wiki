@@ -9,7 +9,7 @@ Simple tag helper that will disable a link if the supplied boolean is false. Thi
 
 | Name | Required | Data Type | Descirption |
 |------|----------|-----------|-------------|
-| asp-enabled | Required | Boolean |  |
+| asp-enabled | Required | Boolean | Boolean that sets if the link is enabled or not |
 
 
 ## CSS
