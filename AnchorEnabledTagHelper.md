@@ -1,5 +1,3 @@
-## AnchorEnabledTagHelper
-
 Simple tag helper that will disable a link if the supplied boolean is false. This is done by adding the class `disable-link`. The CSS below is required.
 
 ### Usage
