@@ -1,4 +1,4 @@
-### Tag Helpers
+## Tag Helpers
 
 * [[AnchorEnabledTagHelper]]
 * [[BreadcrumbTagHelper]]
