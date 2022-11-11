@@ -7,8 +7,10 @@ Tag helper that generates all of the standard elements used in a form for a fiel
 <formField asp-for="IntProperty"></formField>
 <formField asp-for="DateOnlyProperty" template="Date"></formField>
 
--- output --
+```
+#### Output
 
+```html
 <div class="mb-3">
     <label for="StringProperty">StringProperty</label>
     <input type="text" id="StringProperty" name="StringProperty" class="form-control" />
