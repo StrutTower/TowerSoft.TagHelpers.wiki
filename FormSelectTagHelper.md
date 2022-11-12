@@ -3,7 +3,7 @@ Similar to [[FormFieldTagHelper]] except this tag helper is for select lists
 ## Usage
 
 ```html
-
+<formSelect asp-for="Property" 
 ```
 
 #### Output
@@ -15,3 +15,5 @@ Similar to [[FormFieldTagHelper]] except this tag helper is for select lists
 ## Attributes
 
 | Name | Required | Data type | Description |
+|-|:-:|:-:|-|
+
