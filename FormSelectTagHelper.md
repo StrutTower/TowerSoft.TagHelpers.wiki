@@ -27,6 +27,6 @@ Similar to [[FormFieldTagHelper]] except this tag helper is for select lists
 |-|:-:|:-:|-|
 | asp-for | Required | ModelExpression | |
 | asp-items | Required | SelectList | |
-| asp-option-label | Optional | String (default: "") | The null or blank option in the select list. Set to null to exclude that option from the select list.
+| asp-option-label | Optional | String (default: "") | The null or blank option in the select list. Set to null to exclude that option from the select list. |
 | label | Optional | String | Overrides the label for the field |
 | multiple | Optional | Boolean (default: false) | Sets if the select will allow multiple selected items. |
