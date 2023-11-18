@@ -3,7 +3,8 @@
 ## Usage
 
 ```html
-
+<hrFormField asp-for="Property"></hrFormField>
+<hrFormField asp-for="DateProperty" template="Date"></hrFormField>
 ```
 
 ### Attributes
