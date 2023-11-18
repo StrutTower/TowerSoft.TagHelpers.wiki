@@ -5,6 +5,7 @@
 ```html
 <hrFormField asp-for="Property"></hrFormField>
 <hrFormField asp-for="DateProperty" template="Date"></hrFormField>
+<!--template="Date" will render the input as a input[type="date"] instead of the default input[type="datetime-local"]-->
 ```
 
 ### Attributes
