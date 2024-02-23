@@ -5,7 +5,7 @@ Tag helper that generates all of the standard elements used in a form for a fiel
 ```html
 <formField asp-for="StringProperty"></formField>
 <formField asp-for="IntProperty"></formField>
-<formField asp-for="DateOnlyProperty" template="Date"></formField>
+<formField asp-for="DateOnlyProperty" renderer="Date"></formField>
 
 ```
 #### Output
