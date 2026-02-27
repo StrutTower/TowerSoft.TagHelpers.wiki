@@ -18,3 +18,8 @@ Tag helper for rendering Bootstrap's breadcrumbs.
 | asp-controller | Optional | String | Used for the link's href. Same as the asp-controller on `a` elements |
 | asp-area | Optional | String | Used for the link's href. Same as the asp-area on `a` elements |
 | asp-route | Optional | RouteValues | Used for the link's href. Same as the asp-route on `a` elements |
+
+
+## breadcrumb-home
+
+Creates a home breadcrumb. The all attributes are the same as breadcrumb but are all optional. Without any attributes the link to point to the HomeController, Index action, in the blank/root area. The default text is 'Home' unless something else is provided in the content of the tag helper.
