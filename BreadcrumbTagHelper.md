@@ -1,5 +1,11 @@
 Tag helper for rendering Bootstrap's breadcrumbs.
 
+## Deprecation Warning
+breadcrumb-item has been changed to breadcrumb
+breadcrumb-item-home has been changed to breadcrumb-home
+
+The old tag helpers will still work but the link to display in red as a warning to update to the new syntax only if a debugger is currently attached.
+
 ## Usage
 
 ```html
