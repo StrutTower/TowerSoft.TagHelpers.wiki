@@ -4,16 +4,13 @@ Tag helper for rendering Bootstrap's breadcrumbs.
 
 ```html
 <breadcrumbs>
-    <breadcrumb-item asp-action="Index" asp-controller="Home" asp-area="">Home</breadcrumb-item>
-    <breadcrumb-item asp-action="Test" asp-controller="Home" asp-area="">Test</breadcrumb-item>
-    <breadcrumb-item>Current Page</breadcrumb-item>
+    <breadcrumb-home />
+    <breadcrumb asp-action="Test" asp-controller="Home" asp-area="">Test</breadcrumb>
+    <breadcrumb>Current Page</breadcrumb>
 </breadcrumbs>
 ```
 
-## Attributes
-None. breadcrumb-item has all of the attributes
-
-## Breadcrumb-Item Attributes
+## Breadcrumb Attributes
 
 | Name | Required | Data Type | Description |
 |---|---|---|---|
